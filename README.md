@@ -1,8 +1,9 @@
-# video-tutorial-amelie-
+# video-tutorial-amelie
 
 Since we can also explore a concept from our coursework, I have selected an article about a research project by the Stockholm Environment Institute that utilizes PGIS, and I will be presenting this project.
 I recorded and created this video myself using Canva. 
 
+[Link to the Video (Amelie)](https://unigraz-my.sharepoint.com/:v:/r/personal/amelie_meyer_edu_uni-graz_at/_layouts/15/stream.aspx?id=%2Fpersonal%2Famelie_meyer_edu_uni-graz_at%2FDocuments%2FGIS%20Video%2FWhat%20makes%20a%20city%20liveable.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQrMzM-5EEr_TaMz84rfMD57EgUD61Fw1KK06D-NmPPL6rvXNw)
 
 Sources : 
 When creating the video, I used a few visualizations and icons, all of these come from the free version of Canva.
