@@ -3,7 +3,7 @@
 Since we can also explore a concept from our coursework, I have selected an article about a research project by the Stockholm Environment Institute that utilizes PGIS, and I will be presenting this project.
 I recorded and created this video myself using Canva. 
 
-[Link to the Video (Amelie)](https://unigraz-my.sharepoint.com/:f:/r/personal/amelie_meyer_edu_uni-graz_at/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Famelie%5Fmeyer%5Fedu%5Funi%2Dgraz%5Fat%2FDocuments%2FGIS%20Video&share=cgrk5NHseOdXTJt4mVykJh%5FYEgUDCI1fOUFESLQsGadnuVYtcQ)
+[**Link to download the video (Amelie)**](https://unigraz-my.sharepoint.com/:f:/r/personal/amelie_meyer_edu_uni-graz_at/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Famelie%5Fmeyer%5Fedu%5Funi%2Dgraz%5Fat%2FDocuments%2FGIS%20Video&share=cgrk5NHseOdXTJt4mVykJh%5FYEgUDCI1fOUFESLQsGadnuVYtcQ)
 
 Sources : 
 When creating the video, I used a few visualizations and icons, all of these come from the free version of Canva.
